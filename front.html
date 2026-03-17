@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<head>
+  
+</head>
+<body>
+    <h1 style="text-align: center; margin: 20px;">Hide PII</h1>
+    <div style="display:flex; align-items: center; flex-direction: column; justify-content: center;" >
+        <p>Choose input format : </p>
+        <form style="margin:20px">
+            <input  onchange="toggle()"  name="filetype" type="radio" id="pdf" value="PDF">
+            <label for="pdf">PDF</label><br>
+            <input onchange="toggle()" name="filetype" type="radio" id="text" value="Text">
+            <label for="text">Text</label><br>   
+        </form>
+        <input type="file" id="file" style="display: none;" placeholder="Upload file">
+        <input type="text" id="textbox" style="display:none;" placeholder="Enter text">
+    </div>
+    
+    <script src="script.js"></script>
+</body>
