@@ -1,0 +1,1 @@
+# have to create a python script using Pydiode , which can communicate with the browser java script 9 using script tag in html)
